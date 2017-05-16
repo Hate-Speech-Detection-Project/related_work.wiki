@@ -6,3 +6,20 @@ The general structure is:
 * Link
 * What they did
 * What we can learn
+
+## Done: _Papers read_
+
+* [Abusive Language Detection in Online User Content](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Abusive-Language-Detection-in-Online-User-Content)
+* Hate Speech Detection with Comment Embeddings _(not yet added to the wiki)_
+* Detecting Hate Speech on the World Wide Web _(not yet added to the wiki)_
+* Automated Hate Speech Detection and the Problem of Offensive Language _(not yet added to the wiki)_
+* Mining User Comment Activity for Detecting Forum Spammers in YouTube _(not yet added to the wiki)_
+
+## Doing: _Reading in progress_
+
+* A Lexicon-Based Approach for Hate Speech Detection
+
+## Todo: _Coming soon_
+
+* A Clash of Cultures - The Integration of User-generated Content within Professional Journalistic Frameworks at British Newspaper Websites
+* Comment Is Free but Facts Are Sacred - User generated Content and Ethical Constructs at the Guardian
