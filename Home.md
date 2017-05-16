@@ -23,3 +23,9 @@ The general structure is:
 
 * A Clash of Cultures - The Integration of User-generated Content within Professional Journalistic Frameworks at British Newspaper Websites
 * Comment Is Free but Facts Are Sacred - User generated Content and Ethical Constructs at the Guardian
+
+## Backlog: _Under consideration_
+
+* Offensive Language Detection Using Multi-level Classification
+* Detection of Harassment on Web 2.0
+* Filtering Offensive Language in Online Communities using Grammatical Relations
