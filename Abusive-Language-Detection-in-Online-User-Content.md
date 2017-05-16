@@ -1,6 +1,6 @@
 # Abusive Language Detection in Online User Content
 
-[paper available here](www2016.net/proceedings/proceedings/p145.pdf)
+[paper available here](http://www2016.net/proceedings/proceedings/p145.pdf)
 
 ## What they did
 
