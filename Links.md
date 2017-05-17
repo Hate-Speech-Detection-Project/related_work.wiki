@@ -46,3 +46,8 @@
 
 * [Google Code Archive - word2vec](https://code.google.com/archive/p/word2vec/)  
   implementation of the continuous bag-of-words and skip-gram architectures for computing vector representations of words
+
+## NLP and related courses
+
+* [Stanford: NLP with Deep Learning](https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6)  
+  YouTube playlist containing a lecture collection from winter 2017
