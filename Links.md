@@ -1,0 +1,19 @@
+# Links
+
+[Hatebase.org](https://hatebase.org)  
+online repository of structured, multilingual, usage-based hate speech
+
+[WordNet](https://wordnet.princeton.edu/)  
+lexical database for _English_
+
+[Java API for WordNet Searching (JAWS)](https://github.com/jaytaylor/jaws)  
+API that provides Java applications with the ability to retrieve data from the WordNet database
+
+[Stanford NLP Software](https://nlp.stanford.edu/software/)  
+Parser, POS tagger, Named Entity Recognition, Tokenizer, Classifier and more...
+
+[NLP4J](https://emorynlp.github.io/nlp4j/)  
+NLP toolkit for JVM languages
+
+[Google Code Archive - word2vec](https://code.google.com/archive/p/word2vec/)  
+implementation of the continuous bag-of-words and skip-gram architectures for computing vector representations of words
