@@ -10,7 +10,7 @@ The general structure is:
 ## Done: _Papers read_
 
 * [Abusive Language Detection in Online User Content](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Abusive-Language-Detection-in-Online-User-Content)
-* Hate Speech Detection with Comment Embeddings _(not yet added to the wiki)_
+* [Hate Speech Detection with Comment Embeddings](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Hate-Speech-Detection-with-Comment-Embeddings)
 * Detecting Hate Speech on the World Wide Web _(not yet added to the wiki)_
 * Automated Hate Speech Detection and the Problem of Offensive Language _(not yet added to the wiki)_
 * Mining User Comment Activity for Detecting Forum Spammers in YouTube _(not yet added to the wiki)_
