@@ -11,7 +11,7 @@
 * [Noun Associations for German](http://www.psycholing.es.uni-tuebingen.de/nag/index.php)  
   large database of free associations for _German_ nouns
 
-* [(Web)Celex)](http://celex.mpi.nl/)  
+* [(Web)Celex](http://celex.mpi.nl/)  
   webbased interface to the lexical database of the centre for lexical information
 
 ## Lexical databases (_English_ only)
