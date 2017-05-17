@@ -30,6 +30,7 @@ For interesting code repositories and other online resources see also [Links](ht
 
 ### Backlog: _Under consideration_
 
+* Smokey - Automatic Recognition of Hostile Messages
 * Offensive Language Detection Using Multi-level Classification
 * Detection of Harassment on Web 2.0
 * Filtering Offensive Language in Online Communities using Grammatical Relations
