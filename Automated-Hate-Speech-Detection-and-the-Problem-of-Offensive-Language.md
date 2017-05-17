@@ -15,23 +15,23 @@ Interesting link: [Hatebase.org](https://www.hatebase.org/)
 
 Their workflow:
 * Preprocessing
-    * Lowercasing
-    * Stemming
+  * Lowercasing
+  * Stemming
 * Feature extraction
-    * Unigram, bigram, trigram features - weighted by TF-IDF
-    * POS tag unigrams, bograms, trograms
-    * Sentiment scores
-    * Binary and count indicators for URLs
-    * Numbers of characters, words, syllables
+  * Unigram, bigram, trigram features - weighted by TF-IDF
+  * POS tag unigrams, bograms, trograms
+  * Sentiment scores
+  * Binary and count indicators for URLs
+  * Numbers of characters, words, syllables
 * Possible models
-    * Logistic regression
-    * Naïve Bayes
-    * Decision trees
-    * Random forests
-    * Linear SVMs
+  * Logistic regression
+  * Naïve Bayes
+  * Decision trees
+  * Random forests
+  * Linear SVMs
 * One-versus-all approach:
-    * A separate classifier is trained for each class and the class label with highest predicted probability is being used.
-    * When probability of being offensive is marginally higher than probability of being hate speech -> it's usually hate speech.
+  * A separate classifier is trained for each class and the class label with highest predicted probability is being used.
+  * When probability of being offensive is marginally higher than probability of being hate speech -> it's usually hate speech.
 
 Observations:
 * Recurring phrases are uncommon, but usually quotes (e.g. song lyrics) or figures of (non-hate) speech.
