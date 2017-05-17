@@ -30,6 +30,9 @@
 * [Stanford NLP Software](https://nlp.stanford.edu/software/)  
   Parser, POS tagger, Named Entity Recognition, Tokenizer, Classifier and more...
 
+* [UPenn NLP Resources](http://nlp.cis.upenn.edu/resources.php#)  
+  links to parsers, taggers, ...
+
 * [NLP4J](https://emorynlp.github.io/nlp4j/)  
   NLP toolkit for JVM languages
 
