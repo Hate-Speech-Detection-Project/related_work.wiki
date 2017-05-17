@@ -25,6 +25,14 @@
 * [Java API for WordNet Searching (JAWS)](https://github.com/jaytaylor/jaws)  
   API that provides Java applications with the ability to retrieve data from the WordNet database
 
+## Other GitHub projects
+
+* [Lukovnikov, Denis: Hate Speech](https://github.com/lukovnikov/hatespeech)  
+  code base to predict whether a comment posted during a public discussion is considered insulting
+
+* [Futurice: Hate Speech Detection](https://github.com/futurice/spice-hate_speech_detection)  
+  project where the goal is to detect hate speech in social media
+
 ## Various NLP Software
 
 * [Stanford NLP Software](https://nlp.stanford.edu/software/)  
