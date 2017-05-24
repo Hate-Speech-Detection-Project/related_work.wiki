@@ -39,10 +39,10 @@
     * token n-grams (1-2)
   * linguistic features
     * length of comment, average word length
-    * number of punctuations (generally or specific)
-    * number of one letter tokens, capitalized letters, URLs
+    * number of punctuations (generally or specific characters)
+    * numbers of one letter tokens, capitalized letters, URLs
     * number of tokens with non-alphabetic characters
-    * number of poiteness words, modal words, unknown words (compared to dictionary)
+    * numbers of politeness words, modal words, unknown words (compared to dictionary)
     * number of blacklisted words
   * syntactic features (to capture long-range dependencies between words)
      * parent, grandparent, children of node
