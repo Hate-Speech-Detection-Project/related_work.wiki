@@ -11,7 +11,7 @@ For interesting code repositories and other online resources see also [Links](ht
 
 ## List of papers
 
-### Done: _Papers read_
+### Done
 
 * [Abusive Language Detection in Online User Content](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Abusive-Language-Detection-in-Online-User-Content) [[PDF](http://www2016.net/proceedings/proceedings/p145.pdf)]
 * [Hate Speech Detection with Comment Embeddings](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Hate-Speech-Detection-with-Comment-Embeddings) [[PDF](http://www.www2015.it/documents/proceedings/companion/p29.pdf)]
@@ -19,15 +19,15 @@ For interesting code repositories and other online resources see also [Links](ht
 * [Automated Hate Speech Detection and the Problem of Offensive Language](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Automated-Hate-Speech-Detection-and-the-Problem-of-Offensive-Language) [[PDF](https://arxiv.org/pdf/1703.04009)]
 * [Mining User Comment Activity for Detecting Forum Spammers in YouTube](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Mining-User-Comment-Activity-for-Detecting-Forum-Spammers-in-YouTube) [[PDF](http://ir.ii.uam.es/usewod2011/usewod2011_sureka.pdf)]
 * [A Lexicon-Based Approach for Hate Speech Detection](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/A-Lexicon-based-Approach-for-Hate-Speech-Detection) [[PDF](http://www.sersc.org/journals/IJMUE/vol10_no4_2015/21.pdf)]
+* [Mein Bot und ich](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Mein-Bot-und-ich) [[online](http://www.zeit.de/digital/2016-09/kuenstliche-intelligenz-kommentar-bot-zeit/komplettansicht)]
 
-### Doing: _Andreas's article_
-
-* Andreas Loos: Mein Bot und ich [[online](http://www.zeit.de/digital/2016-09/kuenstliche-intelligenz-kommentar-bot-zeit/komplettansicht)]
-
-### Todo: _Coming soon_
+### Doing
 
 * Smokey - Automatic Recognition of Hostile Messages [[PDF](https://pdfs.semanticscholar.org/cfdb/d493474a8f5ac2d222e507437495a9877dc3.pdf)]
 * Offensive Language Detection Using Multi-level Classification [[PDF](http://www.eiti.uottawa.ca/~diana/publications/Flame_Final.pdf)]
+
+### Todo
+
 * Detection of Harassment on Web 2.0 [[PDF](https://pdfs.semanticscholar.org/eb1c/1f28b7615eee5530a7b9f1b3d36f6c7eb53c.pdf)]
 * Filtering Offensive Language in Online Communities using Grammatical Relations [[PDF](https://pdfs.semanticscholar.org/bd7f/a636a644ef1889c0ce5efe2036ff31cff320.pdf)]
 
