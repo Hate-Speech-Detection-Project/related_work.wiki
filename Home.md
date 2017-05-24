@@ -24,10 +24,11 @@ For interesting code repositories and other online resources see also [Links](ht
 
 ### Doing
 
-* Offensive Language Detection Using Multi-level Classification [[PDF](http://www.eiti.uottawa.ca/~diana/publications/Flame_Final.pdf)]
+[nothing to see here]
 
 ### Todo
 
+* Offensive Language Detection Using Multi-level Classification [[PDF](http://www.eiti.uottawa.ca/~diana/publications/Flame_Final.pdf)]
 * Detection of Harassment on Web 2.0 [[PDF](https://pdfs.semanticscholar.org/eb1c/1f28b7615eee5530a7b9f1b3d36f6c7eb53c.pdf)]
 * Filtering Offensive Language in Online Communities using Grammatical Relations [[PDF](https://pdfs.semanticscholar.org/bd7f/a636a644ef1889c0ce5efe2036ff31cff320.pdf)]
 
