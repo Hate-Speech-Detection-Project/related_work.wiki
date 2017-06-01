@@ -20,14 +20,14 @@ For interesting code repositories and other online resources see also [Links](ht
 * [Mining User Comment Activity for Detecting Forum Spammers in YouTube](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Mining-User-Comment-Activity-for-Detecting-Forum-Spammers-in-YouTube) [[PDF](http://ir.ii.uam.es/usewod2011/usewod2011_sureka.pdf)]
 * [A Lexicon-Based Approach for Hate Speech Detection](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/A-Lexicon-based-Approach-for-Hate-Speech-Detection) [[PDF](http://www.sersc.org/journals/IJMUE/vol10_no4_2015/21.pdf)]
 * [Mein Bot und ich](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Mein-Bot-und-ich) [[online](http://www.zeit.de/digital/2016-09/kuenstliche-intelligenz-kommentar-bot-zeit/komplettansicht)]
-* [Smokey - Automatic Recognition of Hostile Messages](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Smokey---Automatic-Recognition-of-Hostile-Messages) [[PDF](https://pdfs.semanticscholar.org/cfdb/d493474a8f5ac2d222e507437495a9877dc3.pdf)]
 
 ### Doing
 
-[nothing to see here]
+* [Smokey - Automatic Recognition of Hostile Messages](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Smokey---Automatic-Recognition-of-Hostile-Messages) [[PDF](https://pdfs.semanticscholar.org/cfdb/d493474a8f5ac2d222e507437495a9877dc3.pdf)]
 
 ### Todo
 
+* Early Detection of Policy Violations in a Social Media Site - A Bayesian Belief Network Approach [[PDF](https://www.researchgate.net/profile/Giuseppe_Petracca/publication/261523458_Early_Detection_of_Policies_Violations_in_a_Social_Media_Site_A_Bayesian_Belief_Network_Approach/links/5799386408ae33e89fb0c6e6.pdf)] _<- recommended_
 * Offensive Language Detection Using Multi-level Classification [[PDF](http://www.eiti.uottawa.ca/~diana/publications/Flame_Final.pdf)]
 * Detection of Harassment on Web 2.0 [[PDF](https://pdfs.semanticscholar.org/eb1c/1f28b7615eee5530a7b9f1b3d36f6c7eb53c.pdf)]
 * Filtering Offensive Language in Online Communities using Grammatical Relations [[PDF](https://pdfs.semanticscholar.org/bd7f/a636a644ef1889c0ce5efe2036ff31cff320.pdf)]
