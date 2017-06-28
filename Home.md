@@ -20,11 +20,11 @@ For interesting code repositories and other online resources see also [Links](ht
 * [Mining User Comment Activity for Detecting Forum Spammers in YouTube](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Mining-User-Comment-Activity-for-Detecting-Forum-Spammers-in-YouTube) [[PDF](http://ir.ii.uam.es/usewod2011/usewod2011_sureka.pdf)]
 * [A Lexicon-Based Approach for Hate Speech Detection](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/A-Lexicon-based-Approach-for-Hate-Speech-Detection) [[PDF](http://www.sersc.org/journals/IJMUE/vol10_no4_2015/21.pdf)]
 * [Mein Bot und ich](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Mein-Bot-und-ich) [[online](http://www.zeit.de/digital/2016-09/kuenstliche-intelligenz-kommentar-bot-zeit/komplettansicht)]
-* [Early Detection of Policy Violations in a Social Media Site - A Bayesian Belief Network Approach](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Early-Detection-of-Policy-Violations-in-a-Social-Media-Site---A-Bayesian-Belief-Network-Approach) [[PDF](https://www.researchgate.net/profile/Giuseppe_Petracca/publication/261523458_Early_Detection_of_Policies_Violations_in_a_Social_Media_Site_A_Bayesian_Belief_Network_Approach/links/5799386408ae33e89fb0c6e6.pdf)]
 * [A Survey on Hate Speech Detection using Natural Language Processing](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/A-Survey-on-Hate-Speech-Detection-using-Natural-Language-Processing) [[PDF](http://www.aclweb.org/anthology/W/W17/W17-1101.pdf)]
 
-### Doing
+### Doing (work in progress)
 
+* [Early Detection of Policy Violations in a Social Media Site - A Bayesian Belief Network Approach](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Early-Detection-of-Policy-Violations-in-a-Social-Media-Site---A-Bayesian-Belief-Network-Approach) [[PDF](https://www.researchgate.net/profile/Giuseppe_Petracca/publication/261523458_Early_Detection_of_Policies_Violations_in_a_Social_Media_Site_A_Bayesian_Belief_Network_Approach/links/5799386408ae33e89fb0c6e6.pdf)]
 * [Smokey - Automatic Recognition of Hostile Messages](https://github.com/Hate-Speech-Detection-Project/related_work/wiki/Smokey---Automatic-Recognition-of-Hostile-Messages) [[PDF](https://pdfs.semanticscholar.org/cfdb/d493474a8f5ac2d222e507437495a9877dc3.pdf)]
 
 ### Todo
