@@ -12,4 +12,4 @@
 
 ## What we can learn
 
-* **[wip]**
+* *[todo]*
